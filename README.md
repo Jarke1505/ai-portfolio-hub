@@ -2,6 +2,8 @@
 
 A control view for an AI Portfolio Manager. It shows what is on the industrial AI book, why it is funded, where value is realized, and which initiatives should be held at the next stage-gate.
 
+**Live demo:** [https://yulia-ai-portfolio.streamlit.app](https://yulia-ai-portfolio.streamlit.app)
+
 `data/ai_portfolio_mock.csv` is a 25-row synthetic dataset built to demonstrate that steering logic. It is not a historical book and not a financial forecast. Investment, value cases, and stages are scaled so the portfolio ROI is positive, while some pilots and the retired case have not earned back their cost.
 
 The steering pitch is in [docs/ai-portfolio-pitch.pdf](docs/ai-portfolio-pitch.pdf) and [docs/ai-portfolio-pitch.pptx](docs/ai-portfolio-pitch.pptx).
