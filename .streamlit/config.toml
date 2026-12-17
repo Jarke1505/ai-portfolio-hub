@@ -1,0 +1,40 @@
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#FF6B35"
+backgroundColor = "#F7F8FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1C2833"
+font = "sans serif"
+
+[theme.sidebar]
+backgroundColor = "#1F2933"
+secondaryBackgroundColor = "#2C3844"
+textColor = "#F4F1EC"
+primaryColor = "#FF6B35"
+
+[theme.light]
+primaryColor = "#FF6B35"
+backgroundColor = "#F7F8FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1C2833"
+
+[theme.light.sidebar]
+backgroundColor = "#1F2933"
+secondaryBackgroundColor = "#2C3844"
+textColor = "#F4F1EC"
+primaryColor = "#FF6B35"
+
+[theme.dark]
+primaryColor = "#FF6B35"
+backgroundColor = "#F7F8FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1C2833"
+
+[theme.dark.sidebar]
+backgroundColor = "#1F2933"
+secondaryBackgroundColor = "#2C3844"
+textColor = "#F4F1EC"
+primaryColor = "#FF6B35"
